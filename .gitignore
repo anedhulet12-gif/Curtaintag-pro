@@ -1,0 +1,33 @@
+# Revit Plugin GitIgnore
+
+# Build results
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+
+# Visual Studio files
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Packages
+packages/
+*.nupkg
+
+# Revit specific
+*.backup.*
+*.000*.rvt
+*.000*.rfa
+*.log
+
+# Project specific
+CurtainTagPro.bundle/
+PackageContents.xml
+Install_CurtainTagPro.ps1
+CreateBundle.ps1
+
+# Settings
+Settings.json
+config.json

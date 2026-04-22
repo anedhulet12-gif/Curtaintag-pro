@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RevitAddIns>
+  <AddIn Type="Application">
+    <Name>CurtainTag Pro</Name>
+    <Assembly>CurtainTagPro\CurtainTagPro.dll</Assembly>
+    <FullClassName>CurtainTagPro.App</FullClassName>
+    <ClientId>f8d3876e-8ab8-469b-a675-148a5b4392a6</ClientId>
+    <VendorId>ADSK</VendorId>
+    <VendorDescription>CurtainTagPro</VendorDescription>
+  </AddIn>
+</RevitAddIns>
